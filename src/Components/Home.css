@@ -1,0 +1,36 @@
+/* Home.css — page-level tweaks for the Home route.
+   Navbar styling now lives in Navbar.css (shared across all pages). */
+
+.social-section h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-link svg {
+  transition: transform 0.3s var(--ease-bounce, ease);
+}
+
+.social-link:hover svg {
+  transform: translateY(-2px) scale(1.1);
+}
+
+/* Small Android phones: keep the hero comfortable to read/tap */
+@media screen and (max-width: 420px) {
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
